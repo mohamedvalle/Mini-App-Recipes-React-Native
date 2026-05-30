@@ -1,5 +1,5 @@
 #  Mini App Recipes — React Native (Expo)
-
+**Réalisé par : Neyane Mohamed Vall**
 Mini-application mobile développée avec **React Native + Expo**, consommant l'API REST publique **[TheMealDB](https://www.themealdb.com)**.
 
 Projet réalisé dans le cadre du cours de React Native 
